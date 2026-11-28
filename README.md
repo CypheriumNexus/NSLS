@@ -25,13 +25,15 @@ It serves as a centralized portfolio of membership credentials, certificates, re
 ## Membership & Credentials
 
 <details>
-<summary><strong>📜 Digital Certificates</strong></summary>
+<summary><strong>📜 NSLS Membership Certificate</strong></summary>
 
-Official digital certificates associated with my NSLS membership and achievements.
+<br>
 
-<p align="center">
-  <img src="Digital%20Certificates/NSLS-Membership-Certificate.png" alt="NSLS Membership Certificate" width="85%">
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/CypheriumNexus/NSLS/main/Assets/NSLS%20Membership%20Certificate.jpg"
+       alt="NSLS Membership Certificate"
+       width="85%">
+</div>
 
 </details>
 
