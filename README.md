@@ -25,12 +25,12 @@ It serves as a centralized portfolio of membership credentials, certificates, re
 ## Membership & Credentials
 
 <details>
-<summary><strong>📜 Membership Certificate</strong></summary>
+<summary><strong>📜 Digital Certificates</strong></summary>
 
-Documentation verifying NSLS membership and induction.
+Official digital certificates associated with my NSLS membership and achievements.
 
 <p align="center">
-  <img src="assets/NSLS-Membership-Certificate.png" alt="NSLS Membership Certificate" width="80%">
+  <img src="Digital%20Certificates/NSLS-Membership-Certificate.png" alt="NSLS Membership Certificate" width="85%">
 </p>
 
 </details>
@@ -67,11 +67,11 @@ Supplementary records and materials associated with NSLS membership and particip
 ```text
 NSLS/
 ├── assets/
-│   ├── NSLS-Logo.png
-│   ├── NSLS-Membership-Certificate.png
-│   └── README-Images/
+│   └── NSLS-Logo.png
 │
-├── certificates/
+├── Digital Certificates/
+│   └── NSLS-Membership-Certificate.png
+│
 ├── recognition/
 ├── leadership-development/
 └── README.md
