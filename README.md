@@ -40,6 +40,36 @@ It serves as a centralized portfolio of membership credentials, certificates, re
 <details>
 <summary><strong>🏅 Membership Recognition & Awards</strong></summary>
 
+<details>
+<summary><b>Digital Badges & Credentials</b></summary>
+
+<br>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <b>Foundations of Leadership</b><br><br>
+        <img
+          src="Digital%20Certificates/Badges/Foundations%20of%20Leadership%20Certificate%20-%20Badge.png"
+          alt="Foundations of Leadership Certificate Badge"
+          width="200"
+        />
+      </td>
+      <td align="center" width="50%">
+        <b>Orientation and Leadership Training</b><br><br>
+        <img
+          src="Digital%20Certificates/Badges/Orientation%20and%20Leadership%20Training%20Certificate%20-%20Badge.png"
+          alt="Orientation and Leadership Training Certificate Badge"
+          width="200"
+        />
+      </td>
+    </tr>
+  </table>
+</div>
+
+</details>
+
 Additional recognition, achievements, and membership-related awards.
 
 - Membership recognition
